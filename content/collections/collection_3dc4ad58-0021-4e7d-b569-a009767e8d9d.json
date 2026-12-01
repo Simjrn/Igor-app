@@ -1,0 +1,18 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "collection_3dc4ad58-0021-4e7d-b569-a009767e8d9d",
+  "name": "New collection",
+  "fields": [
+    {
+      "id": "field_f2bd62bc-ad5a-4c55-aa73-9ce26e5769de",
+      "name": "Field",
+      "kind": "text",
+      "cardinality": "one",
+      "required": false
+    }
+  ],
+  "recordFiles": [
+    "../records/record_6039f0cd-64a5-43f3-8a9d-92135c98324c.json"
+  ]
+}

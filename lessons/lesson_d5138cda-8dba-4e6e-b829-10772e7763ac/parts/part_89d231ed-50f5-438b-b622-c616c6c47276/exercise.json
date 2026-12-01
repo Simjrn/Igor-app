@@ -1,0 +1,244 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "exercise_95f58dc3-d8ed-4714-bafd-5694f511dbf4",
+  "type": "match-pairs",
+  "prompt": [
+    {
+      "id": "prompt_2bb09ab6-89a3-4872-b036-da9c0cb566da",
+      "role": "primary",
+      "binding": {
+        "kind": "literal",
+        "value": {
+          "type": "text",
+          "text": "Match conjugations"
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "kind": "matched-pairs",
+    "pairs": [
+      {
+        "leftId": "left_38d2729a-3054-4b1a-b71a-d3380617e21b",
+        "rightId": "right_808f9e0c-1159-4b2b-865a-0be5ab8267f1"
+      },
+      {
+        "leftId": "left_8e6d93a1-a120-487d-bf31-eae810f6480c",
+        "rightId": "right_3609d847-88fc-4f21-a6b4-043ac887cddc"
+      },
+      {
+        "leftId": "left_847e703b-ed6b-4ed5-9473-5dabe7a2bd5c",
+        "rightId": "right_cf94f793-a4d5-4a70-92f1-e130152271b3"
+      },
+      {
+        "leftId": "left_14beab96-9fd4-42d8-820c-4c1104374406",
+        "rightId": "right_da57bcde-278b-4af6-8d5a-3795849b2e81"
+      },
+      {
+        "leftId": "left_e5c778df-d724-414d-8836-752d8b11db53",
+        "rightId": "right_3d71529b-852f-4795-ad5f-95fa673276cb"
+      },
+      {
+        "leftId": "left_f954d7c3-0cc1-4973-ac4a-8e66f945aa2e",
+        "rightId": "right_adeac188-e0f4-4072-96d8-1a8df9795936"
+      }
+    ]
+  },
+  "left": [
+    {
+      "id": "left_38d2729a-3054-4b1a-b71a-d3380617e21b",
+      "body": [
+        {
+          "id": "frag_4a042e18-da31-4a4c-8c62-482047a3d018",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Miä"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_8e6d93a1-a120-487d-bf31-eae810f6480c",
+      "body": [
+        {
+          "id": "frag_ce72c367-0dbf-4afa-a23e-34c217c3606f",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Müü"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_847e703b-ed6b-4ed5-9473-5dabe7a2bd5c",
+      "body": [
+        {
+          "id": "frag_08f29003-92b3-4d9c-a3ec-2405d3132ee0",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Siä"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_14beab96-9fd4-42d8-820c-4c1104374406",
+      "body": [
+        {
+          "id": "frag_a6193334-48c5-4eca-be8b-1d070144e2ef",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Tüü"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_e5c778df-d724-414d-8836-752d8b11db53",
+      "body": [
+        {
+          "id": "frag_8d2615f8-6746-47c9-bc24-53706a1b94e5",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Tämä"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_f954d7c3-0cc1-4973-ac4a-8e66f945aa2e",
+      "body": [
+        {
+          "id": "frag_f68b4fab-49d5-4744-a493-83b04355444e",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Nämäd"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "right": [
+    {
+      "id": "right_808f9e0c-1159-4b2b-865a-0be5ab8267f1",
+      "body": [
+        {
+          "id": "frag_d3377412-ad4d-4455-b24d-ff12e38fcdc5",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "õõn"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_3609d847-88fc-4f21-a6b4-043ac887cddc",
+      "body": [
+        {
+          "id": "frag_197b715a-c253-49fa-ad13-8a99cc7125fa",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "õõmmõ"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_cf94f793-a4d5-4a70-92f1-e130152271b3",
+      "body": [
+        {
+          "id": "frag_32850877-c5c0-45b1-9891-83109c6af00a",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "õõd"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_da57bcde-278b-4af6-8d5a-3795849b2e81",
+      "body": [
+        {
+          "id": "frag_44a29e43-f065-4969-81d3-8ff99700c65c",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "õõttõ"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_3d71529b-852f-4795-ad5f-95fa673276cb",
+      "body": [
+        {
+          "id": "frag_167c23cc-fe9a-4b54-af2e-e5414c1ec336",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "on"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_adeac188-e0f4-4072-96d8-1a8df9795936",
+      "body": [
+        {
+          "id": "frag_06e4fac1-099d-4e6c-b32c-31fde0a14268",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "õlla"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

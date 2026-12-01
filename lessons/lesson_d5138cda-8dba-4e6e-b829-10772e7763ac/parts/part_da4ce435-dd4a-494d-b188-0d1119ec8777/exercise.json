@@ -1,0 +1,244 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "exercise_5b577c75-2de8-4c40-aafe-61142fa80db1",
+  "type": "match-pairs",
+  "prompt": [
+    {
+      "id": "prompt_1fbdd7b3-fbac-4216-bc4f-a354546b3198",
+      "role": "primary",
+      "binding": {
+        "kind": "literal",
+        "value": {
+          "type": "text",
+          "text": "Match the pronouns"
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "kind": "matched-pairs",
+    "pairs": [
+      {
+        "leftId": "left_aa4dc68d-c222-4ff6-8618-23e378c53033",
+        "rightId": "right_ee318d00-9f0f-4b71-a33a-7f70900df5b3"
+      },
+      {
+        "leftId": "left_01a6205b-6094-4a61-b140-c931932665aa",
+        "rightId": "right_ba6747b9-9c28-4bcd-a835-73be32b87bcc"
+      },
+      {
+        "leftId": "left_913a5b26-10b6-480d-84f3-13a12d5966a2",
+        "rightId": "right_c4f23088-fed5-4719-aa43-1216a193ee90"
+      },
+      {
+        "leftId": "left_b1d7f438-27f8-4914-8349-4a0813b218ff",
+        "rightId": "right_535aecad-c19c-47c3-a7c3-806896ef27bc"
+      },
+      {
+        "leftId": "left_cfa71b91-147a-4692-ae36-cf0d0a8ec8b0",
+        "rightId": "right_b7328cea-ec3c-4da1-b8e8-dd123ce59ad7"
+      },
+      {
+        "leftId": "left_e9452036-296e-4609-9ff9-134573c69dd2",
+        "rightId": "right_e6c40102-bbfa-45eb-9ece-056f37a88a3b"
+      }
+    ]
+  },
+  "left": [
+    {
+      "id": "left_aa4dc68d-c222-4ff6-8618-23e378c53033",
+      "body": [
+        {
+          "id": "frag_7a5ccc06-fcfa-4143-9052-fca055d7f8ea",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "he / she"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_01a6205b-6094-4a61-b140-c931932665aa",
+      "body": [
+        {
+          "id": "frag_497f4dbc-a0d3-4a24-84da-3dedde6d27a9",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "I"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_913a5b26-10b6-480d-84f3-13a12d5966a2",
+      "body": [
+        {
+          "id": "frag_c2cb491d-5b7d-441c-bc9a-6db99e9838e1",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "you (multiple people)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_b1d7f438-27f8-4914-8349-4a0813b218ff",
+      "body": [
+        {
+          "id": "frag_4bd7933a-dd21-47f9-a141-e829ee0806fe",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "we"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_cfa71b91-147a-4692-ae36-cf0d0a8ec8b0",
+      "body": [
+        {
+          "id": "frag_e54b2fa2-609e-4f1e-b083-2abfab0b2647",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "you (one person)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "left_e9452036-296e-4609-9ff9-134573c69dd2",
+      "body": [
+        {
+          "id": "frag_ba689f7d-4cfa-4ccd-8f73-01316b3d458d",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "nämäd"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "right": [
+    {
+      "id": "right_ee318d00-9f0f-4b71-a33a-7f70900df5b3",
+      "body": [
+        {
+          "id": "frag_c1de4488-9e04-4e97-adfc-4f77a45ccece",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "tämä"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_ba6747b9-9c28-4bcd-a835-73be32b87bcc",
+      "body": [
+        {
+          "id": "frag_99a537d3-1c06-4e24-acec-c11477154615",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "miä"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_c4f23088-fed5-4719-aa43-1216a193ee90",
+      "body": [
+        {
+          "id": "frag_e3839ef2-3eb1-42f5-9ed6-0ab5fd7a0994",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "tüü"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_535aecad-c19c-47c3-a7c3-806896ef27bc",
+      "body": [
+        {
+          "id": "frag_7e3e0231-85fc-4ebe-99e8-82a16b3ccec5",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "müü"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_b7328cea-ec3c-4da1-b8e8-dd123ce59ad7",
+      "body": [
+        {
+          "id": "frag_9cfa315d-3450-4bf9-b54b-82a30c46afc8",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "siä"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "right_e6c40102-bbfa-45eb-9ece-056f37a88a3b",
+      "body": [
+        {
+          "id": "frag_147e3821-75ad-4a61-baa7-de73b95c12a4",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "they"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

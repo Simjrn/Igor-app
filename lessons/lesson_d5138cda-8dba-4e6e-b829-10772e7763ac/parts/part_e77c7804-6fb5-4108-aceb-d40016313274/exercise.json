@@ -1,0 +1,76 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "exercise_c463f8d1-9a00-4a50-9bb7-6f0a4bc66d02",
+  "type": "multiple-choice",
+  "prompt": [
+    {
+      "id": "prompt_d00b15e1-1a03-4b69-aa61-d698017ec9b0",
+      "role": "primary",
+      "binding": {
+        "kind": "literal",
+        "value": {
+          "type": "text",
+          "text": "Thank you very much!"
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "kind": "selected-options",
+    "correctOptionIds": [
+      "option_287f5b1e-44ab-4e66-a81a-a55e71f5b5a6"
+    ],
+    "select": "one"
+  },
+  "options": [
+    {
+      "id": "option_314dab5c-1909-4d31-80e6-89dce8bad7c0",
+      "body": [
+        {
+          "id": "frag_cde8296b-9a3c-4eaa-a05a-a21c026c0f3e",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "passibo"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "option_287f5b1e-44ab-4e66-a81a-a55e71f5b5a6",
+      "body": [
+        {
+          "id": "frag_9d1c9721-cb7b-435c-a580-0df701ff5c4a",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "suurõd passibad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "option_df2b23b4-be99-4370-b3c6-177ce83b32ea",
+      "body": [
+        {
+          "id": "frag_7ccbf572-d830-43da-be29-7c209b894ea6",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "jäämme üvässi"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

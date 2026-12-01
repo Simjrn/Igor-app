@@ -1,0 +1,142 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "exercise_7e4388ec-6d12-4fa1-9e17-28658918d271",
+  "type": "fill-blank",
+  "prompt": [
+    {
+      "id": "prompt_7a485385-b5fb-407c-9737-6ed315910f13",
+      "role": "primary",
+      "binding": {
+        "kind": "literal",
+        "value": {
+          "type": "text",
+          "text": "Good day"
+        }
+      }
+    }
+  ],
+  "feedback": {
+    "incorrect": [
+      {
+        "id": "frag_f133b357-ff4f-4311-a67b-1f1bc77239af",
+        "role": "primary",
+        "binding": {
+          "kind": "literal",
+          "value": {
+            "type": "text",
+            "text": ""
+          }
+        }
+      }
+    ]
+  },
+  "evaluation": {
+    "kind": "filled-blanks",
+    "blanks": [
+      {
+        "blankId": "blank_c065f10f-be41-48fd-9850-292eb91aca7d",
+        "correctOptionIds": [
+          "tile_609e0d32-7273-4c9e-9abd-2a49722ea249"
+        ]
+      }
+    ]
+  },
+  "stem": [
+    {
+      "kind": "text",
+      "fragment": {
+        "id": "seg_0",
+        "role": "primary",
+        "binding": {
+          "kind": "literal",
+          "value": {
+            "type": "text",
+            "text": "Üvvä "
+          }
+        }
+      }
+    },
+    {
+      "kind": "blank",
+      "id": "blank_c065f10f-be41-48fd-9850-292eb91aca7d"
+    }
+  ],
+  "bank": [
+    {
+      "id": "tile_d9126996-eb66-4838-8410-e15d9df605a3",
+      "body": [
+        {
+          "id": "frag_8c933206-bcf9-4f3e-8698-ec967cfe5937",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "omnikkoa"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile_56515e9c-f407-4286-b207-5f7f6cd2ea27",
+      "body": [
+        {
+          "id": "frag_53b1ff45-64fe-445c-8726-9ae28963579c",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "üüte"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile_609e0d32-7273-4c9e-9abd-2a49722ea249",
+      "body": [
+        {
+          "id": "frag_0ec39d1c-f297-4942-b252-804aaaa48a1a",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "päivää"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile_50fd4f52-cc4f-4568-87f6-ab74748c5893",
+      "body": [
+        {
+          "id": "frag_aedc7970-6c16-4fec-99d6-327a79b1f76c",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "ohtõgoa"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "translation": {
+    "id": "frag_f21ae603-f3cf-4da1-a476-d748025eff28",
+    "role": "translation",
+    "binding": {
+      "kind": "literal",
+      "value": {
+        "type": "text",
+        "text": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "lesson_93bf73fb-3c83-445f-a552-4f43d16e50b1",
+  "title": "Lesson 1",
+  "parts": [
+    {
+      "id": "part_bf6620a8-7498-4a01-a457-f7a7ac7a7067",
+      "title": "Pronunciation",
+      "content": {
+        "kind": "tiptap",
+        "file": "parts/part_bf6620a8-7498-4a01-a457-f7a7ac7a7067/document.json"
+      }
+    },
+    {
+      "id": "part_2230861c-1189-4ae1-b84a-0ca53b595c70",
+      "title": "Greetings",
+      "content": {
+        "kind": "tiptap",
+        "file": "parts/part_2230861c-1189-4ae1-b84a-0ca53b595c70/document.json"
+      }
+    },
+    {
+      "id": "part_0fbcfc83-e446-42fe-a6a9-f14bd2679f14",
+      "title": "Fill-in-the-blank",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_0fbcfc83-e446-42fe-a6a9-f14bd2679f14/exercise.json"
+      }
+    },
+    {
+      "id": "part_53803bc1-0047-4d61-bb8a-e69ceca14607",
+      "title": "Fill-in-the-blank",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_53803bc1-0047-4d61-bb8a-e69ceca14607/exercise.json"
+      }
+    },
+    {
+      "id": "part_82ae88f5-3b8f-4fc2-81c5-7351e8df9a34",
+      "title": "Fill-in-the-blank",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_82ae88f5-3b8f-4fc2-81c5-7351e8df9a34/exercise.json"
+      }
+    },
+    {
+      "id": "part_7b2d486a-993e-4f8e-b122-b60eecd07d46",
+      "title": "Fill-in-the-blank",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_7b2d486a-993e-4f8e-b122-b60eecd07d46/exercise.json"
+      }
+    },
+    {
+      "id": "part_7d511cf2-2b09-4902-808d-d5be9ecc98ab",
+      "title": "Fill-in-the-blank",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_7d511cf2-2b09-4902-808d-d5be9ecc98ab/exercise.json"
+      }
+    },
+    {
+      "id": "part_bf29bd12-72d2-4fb8-be4f-b5f1471142ed",
+      "title": "Match the greetings",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_bf29bd12-72d2-4fb8-be4f-b5f1471142ed/exercise.json"
+      }
+    },
+    {
+      "id": "part_fca62a0d-b0a8-41e2-a267-d31b953a3aa5",
+      "title": "Pick words",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_fca62a0d-b0a8-41e2-a267-d31b953a3aa5/exercise.json"
+      }
+    },
+    {
+      "id": "part_23b0309e-153d-4eb0-a66b-3fbacd909a05",
+      "title": "Pick words",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_23b0309e-153d-4eb0-a66b-3fbacd909a05/exercise.json"
+      }
+    },
+    {
+      "id": "part_6fbe89f7-ed3b-44f1-abc0-05e73f5274a4",
+      "title": "Pick words",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_6fbe89f7-ed3b-44f1-abc0-05e73f5274a4/exercise.json"
+      }
+    }
+  ]
+}

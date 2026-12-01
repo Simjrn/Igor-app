@@ -1,0 +1,76 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "exercise_3753e973-0a64-4d13-8a6e-a260ba876c4a",
+  "type": "multiple-choice",
+  "prompt": [
+    {
+      "id": "prompt_532a7f93-6d44-46b1-94e8-d1ee0cd43510",
+      "role": "primary",
+      "binding": {
+        "kind": "literal",
+        "value": {
+          "type": "text",
+          "text": "Thank you"
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "kind": "selected-options",
+    "correctOptionIds": [
+      "option_207355e8-aa88-4031-a12d-e7ebaf0147c4"
+    ],
+    "select": "one"
+  },
+  "options": [
+    {
+      "id": "option_207355e8-aa88-4031-a12d-e7ebaf0147c4",
+      "body": [
+        {
+          "id": "frag_716e3ad1-905f-42e5-9f4d-34db5269fa66",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Passibo"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "option_d0f74846-147b-4d18-b286-5b21eb3bc009",
+      "body": [
+        {
+          "id": "frag_a8b1f413-2ec7-4d8a-8921-5649dce9b35b",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Suurõd passibad"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "option_c4f0d3ee-0b2b-4c78-89f7-47e9159f5abe",
+      "body": [
+        {
+          "id": "frag_c3498833-3e8d-4ef5-90cc-f0274d7cb06d",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Leib-sool"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

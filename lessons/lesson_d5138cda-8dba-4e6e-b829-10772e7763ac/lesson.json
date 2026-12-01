@@ -1,0 +1,80 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "lesson_d5138cda-8dba-4e6e-b829-10772e7763ac",
+  "title": "Lesson 2",
+  "parts": [
+    {
+      "id": "part_297ffa9d-3d50-4df9-95c5-6b6c70b70518",
+      "title": "More phrases",
+      "content": {
+        "kind": "tiptap",
+        "file": "parts/part_297ffa9d-3d50-4df9-95c5-6b6c70b70518/document.json"
+      }
+    },
+    {
+      "id": "part_e77c7804-6fb5-4108-aceb-d40016313274",
+      "title": "Multiple choice",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_e77c7804-6fb5-4108-aceb-d40016313274/exercise.json"
+      }
+    },
+    {
+      "id": "part_2e308bb0-8db5-4a65-a8ad-70aef6747ad8",
+      "title": "Multiple choice",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_2e308bb0-8db5-4a65-a8ad-70aef6747ad8/exercise.json"
+      }
+    },
+    {
+      "id": "part_31f70a5f-2291-43f8-b6f4-6738c7015b34",
+      "title": "Multiple choice",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_31f70a5f-2291-43f8-b6f4-6738c7015b34/exercise.json"
+      }
+    },
+    {
+      "id": "part_a6ae66e8-581e-4745-a668-a40f58f51982",
+      "title": "Multiple choice",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_a6ae66e8-581e-4745-a668-a40f58f51982/exercise.json"
+      }
+    },
+    {
+      "id": "part_a0ca80a0-9836-4b8d-b5b1-23a4fabc1408",
+      "title": "Pronouns",
+      "content": {
+        "kind": "tiptap",
+        "file": "parts/part_a0ca80a0-9836-4b8d-b5b1-23a4fabc1408/document.json"
+      }
+    },
+    {
+      "id": "part_da4ce435-dd4a-494d-b188-0d1119ec8777",
+      "title": "Match pronouns",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_da4ce435-dd4a-494d-b188-0d1119ec8777/exercise.json"
+      }
+    },
+    {
+      "id": "part_7c737401-bf29-4da5-a710-897f246a4975",
+      "title": "To be",
+      "content": {
+        "kind": "tiptap",
+        "file": "parts/part_7c737401-bf29-4da5-a710-897f246a4975/document.json"
+      }
+    },
+    {
+      "id": "part_89d231ed-50f5-438b-b622-c616c6c47276",
+      "title": "Match conjugation",
+      "content": {
+        "kind": "exercise",
+        "file": "parts/part_89d231ed-50f5-438b-b622-c616c6c47276/exercise.json"
+      }
+    }
+  ]
+}

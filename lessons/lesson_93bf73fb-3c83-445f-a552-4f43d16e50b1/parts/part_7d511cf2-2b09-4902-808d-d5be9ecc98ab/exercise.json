@@ -1,0 +1,116 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "exercise_b1a5fac0-2d55-4eb5-86b8-8e5c9a89f295",
+  "type": "fill-blank",
+  "prompt": [
+    {
+      "id": "prompt_2498d7c5-2b51-4cc7-9ff6-add99f73135e",
+      "role": "primary",
+      "binding": {
+        "kind": "literal",
+        "value": {
+          "type": "text",
+          "text": "Good evening"
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "kind": "filled-blanks",
+    "blanks": [
+      {
+        "blankId": "blank_674c8023-0576-4f35-a53d-c348cebcefea",
+        "correctOptionIds": [
+          "tile_5c2c0e1d-269d-49cb-80fa-7d96f25d7c89"
+        ]
+      }
+    ]
+  },
+  "stem": [
+    {
+      "kind": "text",
+      "fragment": {
+        "id": "seg_0",
+        "role": "primary",
+        "binding": {
+          "kind": "literal",
+          "value": {
+            "type": "text",
+            "text": "Üvvä "
+          }
+        }
+      }
+    },
+    {
+      "kind": "blank",
+      "id": "blank_674c8023-0576-4f35-a53d-c348cebcefea"
+    }
+  ],
+  "bank": [
+    {
+      "id": "tile_1240cb2e-0661-43e3-9c03-f0cf121f64a7",
+      "body": [
+        {
+          "id": "frag_f2138fcc-7f04-4237-9c63-eff95d80cb85",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "päivää"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile_5c2c0e1d-269d-49cb-80fa-7d96f25d7c89",
+      "body": [
+        {
+          "id": "frag_acbaabaf-a360-4f23-a4e3-885d66952951",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "ohtõgoa"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile_1258ff70-50f8-417c-9cb1-a65b2e61201c",
+      "body": [
+        {
+          "id": "frag_a6f28f2b-8fa3-4394-a4b7-4cf0713a6168",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "üüte"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tile_a1de9593-d683-45fb-b265-f50579be85ab",
+      "body": [
+        {
+          "id": "frag_2b47b2b9-3a11-460a-b078-b91f40d34637",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "omnikkoa"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

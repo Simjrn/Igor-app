@@ -1,0 +1,76 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "exercise_03dc95bf-dc4b-4d46-a221-94a2c5ed5b8f",
+  "type": "multiple-choice",
+  "prompt": [
+    {
+      "id": "prompt_b9edc9db-a4d1-492f-be7f-e71a5ff2f735",
+      "role": "primary",
+      "binding": {
+        "kind": "literal",
+        "value": {
+          "type": "text",
+          "text": "Enjoy your meal!"
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "kind": "selected-options",
+    "correctOptionIds": [
+      "option_50e58ef2-6ed2-46d4-8966-f32f7235f8f8"
+    ],
+    "select": "one"
+  },
+  "options": [
+    {
+      "id": "option_50e58ef2-6ed2-46d4-8966-f32f7235f8f8",
+      "body": [
+        {
+          "id": "frag_64bce117-06ec-4cdb-bc94-ab2ef61a029e",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Leib-sool"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "option_3989cb0f-c4aa-4727-8312-4deb44965dd4",
+      "body": [
+        {
+          "id": "frag_06bd84c2-2405-43b8-b798-29ccc42c54f6",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Jäämme üvässi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "option_36e3f8a0-0939-4fba-ae6c-734ec2714803",
+      "body": [
+        {
+          "id": "frag_7c15d478-7a1c-4772-a684-c1f400bcc1df",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Tere"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "format": "asakiri-package",
+  "formatVersion": 1,
+  "course": {
+    "id": "course_votic",
+    "revision": 11,
+    "version": "",
+    "title": "Votic",
+    "defaultLocale": "en",
+    "data": {
+      "name": "votic.akc",
+      "sha256": "8b5b739771c95b73cb99adaf047bac704d7d88fd18b87afd1eff2faa79ad5886",
+      "byteSize": 75277
+    }
+  },
+  "packs": [],
+  "assets": {}
+}

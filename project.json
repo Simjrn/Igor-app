@@ -1,0 +1,66 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "assets": [
+    "media/assets/asset_94eb5dd3-0a16-471b-8f4c-8daebd14c8a4/asset.json"
+  ],
+  "collections": [
+    "content/collections/collection_3dc4ad58-0021-4e7d-b569-a009767e8d9d.json"
+  ],
+  "lessons": [
+    "lessons/lesson_93bf73fb-3c83-445f-a552-4f43d16e50b1/lesson.json",
+    "lessons/lesson_d5138cda-8dba-4e6e-b829-10772e7763ac/lesson.json",
+    "lessons/lesson_3d5b2272-b780-4b68-9db2-a2aed69f20cd/lesson.json"
+  ],
+  "outline": [
+    {
+      "id": "unit_f7790433-a85a-41d3-8675-1a7f70176afb",
+      "title": "Unit 1",
+      "lessonIds": [
+        "lesson_93bf73fb-3c83-445f-a552-4f43d16e50b1",
+        "lesson_d5138cda-8dba-4e6e-b829-10772e7763ac",
+        "lesson_3d5b2272-b780-4b68-9db2-a2aed69f20cd"
+      ]
+    },
+    {
+      "id": "unit_54de413a-1aaa-4eaa-a734-ad9fb2f5c6bc",
+      "title": "Unit 2",
+      "lessonIds": []
+    },
+    {
+      "id": "unit_c9615ddd-48ca-4654-ab6d-746105e28b6a",
+      "title": "Unit 3",
+      "lessonIds": []
+    }
+  ],
+  "project": {
+    "defaultLocale": "en",
+    "description": "",
+    "id": "course_votic",
+    "learningLocales": [
+      "Votic"
+    ],
+    "title": "Votic",
+    "subtitle": "",
+    "taughtFlag": "",
+    "taughtFlagAssetId": null,
+    "level": "a1",
+    "estimatedLength": "",
+    "version": "",
+    "releasedOn": "",
+    "license": "",
+    "copyrightHolder": "",
+    "copyrightYear": "",
+    "coverAssetId": "asset_94eb5dd3-0a16-471b-8f4c-8daebd14c8a4",
+    "contributors": [
+      {
+        "id": "3611a99e-3d2c-4d33-8a99-988249e454a3",
+        "name": "",
+        "role": "author",
+        "links": []
+      }
+    ],
+    "funding": [],
+    "sponsors": []
+  }
+}

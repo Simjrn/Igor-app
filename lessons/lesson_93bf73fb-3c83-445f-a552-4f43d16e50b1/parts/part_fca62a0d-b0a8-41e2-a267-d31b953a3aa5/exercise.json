@@ -1,0 +1,111 @@
+{
+  "format": "asakiri-course",
+  "formatVersion": 2,
+  "id": "exercise_cf051b69-20b3-4133-a00c-4e526c38c2e5",
+  "type": "word-order",
+  "prompt": [
+    {
+      "id": "prompt_a9c0fb45-77f6-431f-9da0-f2f618d97203",
+      "role": "primary",
+      "binding": {
+        "kind": "literal",
+        "value": {
+          "type": "text",
+          "text": "Good morning Peter!"
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "kind": "ordered-tokens",
+    "correctOrder": [
+      "token_802f753b-5e1a-49b4-8051-d7df7076a5cc",
+      "token_4f364645-421e-42b9-83ea-b02c166925d1",
+      "token_e5fbee1e-6169-4446-a77f-59063644bf9c"
+    ]
+  },
+  "tokens": [
+    {
+      "id": "token_802f753b-5e1a-49b4-8051-d7df7076a5cc",
+      "body": [
+        {
+          "id": "frag_a84bb0a0-b4e1-4e56-8c18-611a2c431ac5",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Üvvä"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "token_4f364645-421e-42b9-83ea-b02c166925d1",
+      "body": [
+        {
+          "id": "frag_ed750905-cb41-4a3c-9187-d94ef433f61d",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "omnikkoa"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "token_e5fbee1e-6169-4446-a77f-59063644bf9c",
+      "body": [
+        {
+          "id": "frag_af1a56d4-3ad6-4dfb-9bac-fd1c3dbe5c88",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "Petteri"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "distractors": [
+    {
+      "id": "distractor_207786d3-c966-480c-aeb1-cffc55289d07",
+      "body": [
+        {
+          "id": "frag_55206bb1-d0a3-4014-ba92-d76082311cca",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "päivää"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "distractor_887a29a7-3c26-4b31-8bdd-b4e1a6a384f7",
+      "body": [
+        {
+          "id": "frag_0052bae9-7604-4057-96da-5f361913505c",
+          "role": "primary",
+          "binding": {
+            "kind": "literal",
+            "value": {
+              "type": "text",
+              "text": "ohtõgoa"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
